@@ -29,6 +29,7 @@
 
 - Interested in Game Development and coding projects in general.
 - English: Fluent (C2 Level)
+- Anti AI
 
 ---
 
